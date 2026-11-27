@@ -196,7 +196,7 @@ A few **extras** cost Coins, or Points that you earn by watching short ads:
 | VIP for 1 month | 300 ⭐ |
 | VIP for 1 year | 2,400 ⭐ |
 
-**VIP includes:** gender and language filters (English or French) on every search at no extra cost, first place in the queue, instant skips, photos and videos from the first second, and free Discover requests, reconnects and @username swaps.
+**VIP includes:** a gender filter and a language filter (any of the 7 languages) on every search at no extra cost, first place in the queue, instant skips, photos and videos from the first second, and free Discover requests, reconnects and @username swaps.
 
 <sub>Prices as of November 2026. The [FAQ](https://duofield.com/faq/#vip) always has the current ones.</sub>
 
