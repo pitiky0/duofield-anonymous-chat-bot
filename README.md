@@ -247,7 +247,7 @@ Full details: [Privacy policy](https://duofield.com/privacy/)
 
 The bot speaks **English, Français, Bahasa Indonesia, Italiano, Türkçe, فارسی and Русский**. It starts in your Telegram app's language when it's one of these, and you can switch at any time in 👤 Profile. You can chat with your partner in any language: they see exactly what you type.
 
-The website is available in six of them:
+The website is available in all seven:
 
 | Language | Website |
 |---|---|
@@ -257,6 +257,7 @@ The website is available in six of them:
 | Italiano | [duofield.com/it](https://duofield.com/it/) |
 | Türkçe | [duofield.com/tr](https://duofield.com/tr/) |
 | فارسی | [duofield.com/fa](https://duofield.com/fa/) |
+| Русский | [duofield.com/ru](https://duofield.com/ru/) |
 
 ## 🔧 Under the hood
 
